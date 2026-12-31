@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff7f7">
+<title>حكايتنا يا سنفورتي ♡</title>
+<style>
+:root{--pink:#e8a9b8;--rose:#bd7189;--gold:#bd9859;--ink:#59464d;--paper:#fffdfc}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:18px;background:radial-gradient(circle at 10% 10%,#f6dce4,transparent 30%),radial-gradient(circle at 90% 90%,#f2e6d2,transparent 32%),linear-gradient(135deg,#fffaf8,#fff0f3);font-family:Tahoma,Arial,sans-serif;color:var(--ink);display:grid;place-items:center}
+.shell{width:min(760px,100%);min-height:600px;background:#ffffffd9;border:1px solid #efd7df;border-radius:28px;box-shadow:0 20px 60px #875b6b20;overflow:hidden;position:relative}
+.top{padding:17px 24px;border-bottom:1px solid #f1e2e5;display:flex;justify-content:space-between;align-items:center;color:#ad8290;font-size:12px;letter-spacing:.5px}
+.mark{color:var(--gold);font-size:18px}
+main{padding:clamp(25px,6vw,58px);text-align:center}
+.page{display:none;animation:up .55s ease}.page.active{display:block}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px;margin-bottom:15px}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.4;color:var(--rose);margin:8px 0 14px}
+h2{font-size:clamp(24px,4vw,32px);color:var(--rose);margin:5px 0 20px}
+p{font-size:16px;line-height:2.15;margin:13px auto;max-width:590px}
+.small{font-size:13px;color:#a58b91}
+.ornament{font-size:25px;color:var(--gold);margin:12px}
+.letter{background:linear-gradient(145deg,#fffaf7,#fff1f4);border:1px solid #edd5dc;border-radius:20px;padding:24px 22px;margin:22px auto;max-width:570px;box-shadow:0 8px 25px #b77d8b12;text-align:right}
+.envelope{width:150px;height:105px;margin:25px auto 10px;position:relative;background:#eab9c5;border-radius:8px;box-shadow:0 10px 22px #9c6d7c25;cursor:pointer}
+.envelope:before{content:"";position:absolute;inset:0;background:#f4d5dc;clip-path:polygon(0 0,100% 0,50% 58%)}
+.seal{position:absolute;z-index:2;top:40px;left:calc(50% - 18px);width:36px;height:36px;border-radius:50%;background:#bd9859;color:white;display:grid;place-items:center;font-size:19px}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px 0 5px}
+button{border:0;border-radius:999px;padding:13px 23px;background:linear-gradient(110deg,#d98fa4,#c49b5c);color:white;font-size:15px;cursor:pointer;box-shadow:0 7px 18px #c978912b}
+button.secondary{background:#fff;border:1px solid #e7cbd3;color:#a96d81;box-shadow:none}
+input{padding:14px 16px;border-radius:13px;border:1px solid #e8cbd3;text-align:center;font-size:17px;width:min(300px,100%);background:#fff;color:var(--ink)}
+#error{font-size:13px;color:#b45e76;min-height:22px}
+.dots{display:flex;justify-content:center;gap:7px;margin:18px 0 0}
+.dot{width:7px;height:7px;border-radius:50%;background:#ead5dc}.dot.on{background:#c97891;width:19px;border-radius:9px}
+.footer{border-top:1px solid #f1e2e5;padding:14px;text-align:center;font-size:11px;color:#b49da3}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:480px){.shell{min-height:560px}main{padding:28px 20px}p{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top"><span>حكاية صغيرة مخصوصة ليكي</span><span class="mark">✧ ♡ ✧</span></header>
+<main>
+<section class="page active" id="p0">
+ <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div><div class="ornament">✧ ♡ ✧</div>
+ <h1>يا سنفورتي جانا</h1>
+ <p>في كام كلمة نفسي تقريهم براحتك…<br>وكل صفحة فيهم ليها حكاية من حكايتنا.</p>
+ <div class="envelope" onclick="go(1)" role="button" aria-label="افتحي الجواب"><div class="seal">♡</div></div>
+ <p class="small">اضغطي على الجواب عشان تفتحيه</p>
+ <div class="actions"><button onclick="go(1)">افتحي جوابك يا سنفورتي ♡</button></div>
+</section>
+<section class="page" id="p1">
+ <div class="eyebrow">A LETTER FROM ME TO YOU</div><h2>قبل ما نبدأ الحكاية…</h2>
+ <div class="letter">
+  <p>يا جانا، يا سنفورتي ❤️</p>
+  <p>مش عارف إذا كنت هعرف أرتّب كل اللي جوايا في كلام، بس حبيت أعملك حاجة مختلفة، حاجة تفضلي ترجعي لها وتفتكري إن فيه حد حب يقولك كلام حلو بطريقته.</p>
+  <p>دي مش مجرد تهنئة بسنة جديدة؛ دي شوية صفحات عننا، عن بداية حكايتنا، وعن لحظات حلوة ومواقف مش دايمًا كانت سهلة. يمكن الكلام مش هيحكي كل حاجة، بس أتمنى يوصلك إحساسي.</p>
+  <p>خدي وقتك في القراءة… دي معمولة ليكي إنتِ.</p>
+  <p style="text-align:left;color:#bd7189">منّي ليكي، بكل الود ♡</p>
+ </div>
+ <div class="actions"><button onclick="go(2)">نبدأ حكايتنا</button></div>
+</section>
+<section class="page" id="p2">
+ <div class="eyebrow">CHAPTER ONE · 21 / 5 / 2026</div><h2>أول صفحة في حكايتنا</h2><div class="ornament">☕ ♡</div>
+ <p>يوم 21/5/2026… اليوم اللي بدأ منه فصل جديد في حكايتنا.</p>
+ <p>فاكر أول مرة اتقابلنا في الكلية؟ أنا شربت قهوة، وإنتِ شربتي نسكافيه، وقعدنا حبة مع بعض. يمكن بالنسبالك كانت قعدة عادية، بس بالنسبالي كانت من اللحظات اللي بتفضل معلّمة في الذاكرة.</p>
+ <p>والأحلى إني وصلتك لحد الباص… وساعتها مكنتش عايز أروح أصلًا. كنت عايز الوقت يطوّل شوية، والقعدة متخلصش بسرعة.</p>
+ <p>تفاصيل بسيطة جدًا، قهوة ونسكافيه وقعدة في الكلية ومشوار للباص… بس ساعات أبسط التفاصيل هي اللي بتبقى أغلى الذكريات.</p>
+ <div class="actions"><button onclick="go(3)">والطريق بعد كده؟</button></div>
+</section>
+<section class="page" id="p3">
+ <div class="eyebrow">CHAPTER TWO · NOT ALWAYS EASY</div><h2>مش كل يوم كان سهل</h2><div class="ornament">♡</div>
+ <p>أكيد حكايتنا مش كلها لحظات وردية. حصل سوء تفاهم، وزعل، وغيرة… وساعات كلمة أو موقف ممكن يتفهم بطريقة غير اللي كان مقصود بيها.</p>
+ <p>بس أنا مش عايز نفتكر الخلافات كأنها كل الحكاية، ولا نعدّي عليها كأنها مش موجودة. الأهم عندي إننا نتعلم نفهم بعض أكتر، ونتكلم بصراحة وهدوء، ونسمع بعض من غير ما نستعجل الحكم.</p>
+ <p>مش مطلوب مننا نبقى من غير اختلاف، لكن أتمنى لما نختلف ماننساش الاحترام، وما نخليش الزعل يغطّي على الحاجات الحلوة اللي بينا.</p>
+ <p>أنا عايز اللي جاي يبقى فيه تفاهم أكتر، وراحة أكتر، ومساحة آمنة لكل واحد فينا يقول اللي مضايقه من غير خوف أو عتاب يوجع.</p>
+ <div class="actions"><button onclick="go(4)">فيه كلام كمان ليكي</button></div>
+</section>
+<section class="page" id="p4">
+ <div class="eyebrow">CHAPTER THREE · FROM THE HEART</div><h2>حاجات نفسي تعرفيها</h2><div class="ornament">✦</div>
+ <p>يا سنفورتي، أتمنى تعرفي إن وجودك في حياتي له معنى، وإن الذكريات الصغيرة اللي بنعملها سوا مش صغيرة عندي.</p>
+ <p>أنا ممتن للقعدة الأولى، وللقهوة والنسكافيه، وللمشوار لحد الباص، ولكل لحظة حلوة جت بعدها. وبالرغم من أي زعل أو سوء تفاهم، أتمنى نفضل ندي نفسنا فرصة نفهم بعض بشكل أحسن.</p>
+ <p>أتمنى أكون سبب في ابتسامة وراحة، مش ضغط أو تعب. وأتمنى إنتِ كمان تحسي إن صوتك مسموع وإن مشاعرك مهمة، زي ما مشاعري مهمة.</p>
+ <p>مش هقول إن كل حاجة هتبقى مثالية، لكن أقدر أتمنى إننا نختار الكلام بدل التخمين، والهدوء بدل العصبية، والتفاهم بدل ما كل واحد يفضل شايل جواه.</p>
+ <div class="actions"><button onclick="go(5)">نفتح صفحة جديدة</button></div>
+</section>
+<section class="page" id="p5">
+ <div class="eyebrow">A BRAND NEW CHAPTER</div><h2>سنة جديدة… وأمنيات حلوة</h2><div class="ornament">✧ ✧ ✧</div>
+ <p>مع بداية سنة جديدة، أتمنى لك يا جانا فرحة من قلبك، ونجاح في كل خطوة، وراحة بال، وأيام تشبه الحاجات اللي بتحلمي بيها.</p>
+ <p>وأتمنى لو هنكمل نكتب حكايتنا، تبقى صفحاتها الجاية أهدى وأحنّ، مليانة ضحك وذكريات حلوة وتفاهم أكتر.</p>
+ <p>كل سنة وإنتِ طيبة يا سنفورتي. خليكي دايمًا فخورة بنفسك، وماتنسيش إنك تستاهلي كل خير.</p>
+ <div class="letter" style="text-align:center"><h2 style="margin:0">كل سنة وإنتِ سنفورتي ❤️</h2><p class="small">21 · 5 · 2026 — بداية حكايتنا</p><div class="ornament">♡</div></div>
+ <div class="actions"><button class="secondary" onclick="go(0)">ارجعي لأول الصفحة</button></div>
+</section>
+<div class="dots" id="dots"></div>
+</main>
+<div class="footer">MADE ESPECIALLY FOR JANA · WITH LOVE ♡</div>
+</div>
+<script>
+const total=6;
+function go(n){
+ document.querySelectorAll('.page').forEach((p,i)=>p.classList.toggle('active',i===n));
+ document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i===n));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+const dots=document.getElementById('dots');
+for(let i=0;i<total;i++){const d=document.createElement('span');d.className='dot'+(i===0?' on':'');dots.appendChild(d)}
+</script>
+</body></html>
